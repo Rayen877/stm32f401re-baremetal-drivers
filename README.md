@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/ebcbe719-a995-4edb-9916-8985ff82e870
+
 
 # STM32F401RE Bare-Metal Drivers
 
@@ -85,12 +85,16 @@ An I2C driver and `DEMO_I2C` are also included, but that demo is not validated y
 
 ### GPIO
 LD2 stays on while B1 is held.
-
+https://github.com/user-attachments/assets/ebcbe719-a995-4edb-9916-8985ff82e870
 
 ### EXTI
 Each press on B1 toggles LD2, using an interrupt.
 
-<!-- VIDEO EXTI: drag and drop the video here -->
+
+
+https://github.com/user-attachments/assets/2e5d630a-c05e-46b8-a623-1a1510dd5fa8
+
+
 
 ### Timer
 TIM2 toggles LD2 every second in hardware.
@@ -128,7 +132,7 @@ Flash the sketch below ("ESP32 Dev Module"), then open the **ESP32's** COM port 
 
 ## ESP32 code
 
-`esp32/esp32_bridge/esp32_bridge.ino`. It listens on SPI, I2C and UART (GPIO16) and prints what it receives over USB.
+`esp32_bridge.ino`. It listens on SPI, I2C and UART (GPIO16) and prints what it receives over USB.
 
 <details>
 <summary>Show the sketch</summary>
