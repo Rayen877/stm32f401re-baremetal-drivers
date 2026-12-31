@@ -99,7 +99,11 @@ https://github.com/user-attachments/assets/2e5d630a-c05e-46b8-a623-1a1510dd5fa8
 ### Timer
 TIM2 toggles LD2 every second in hardware.
 
-<!-- VIDEO TIMER: drag and drop the video here -->
+
+
+https://github.com/user-attachments/assets/39fc2c0d-c033-4445-a658-eb5fcc1f1a8f
+
+
 
 ### UART (polling)
 A counter message is sent every second.
@@ -115,6 +119,20 @@ Same, sent by DMA. LD2 toggles after each completed transfer.
 Connect a potentiometer between 3V3 and GND, wiper on A0. The raw value and millivolts are printed every 500 ms.
 
 ![ADC demo](docs/images/adc.png)
+
+### I2C with ESP32
+The Nucleo sends a counter message to the ESP32 (address `0x42`) every second.
+
+| Nucleo | ESP32 |
+|---|---|
+| PB8 (D15) | GPIO22 (SCL) |
+| PB9 (D14) | GPIO21 (SDA) |
+| GND | GND |
+
+Flash the ESP32 sketch, start the ESP32, then reset the Nucleo. Open the ESP32's COM port at 115200 baud.
+Add 4.7 kΩ pull-ups to 3.3 V if the bus is unreliable.
+
+![I2C demo](docs/images/i2c.png)
 
 ### SPI with ESP32
 
