@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/ebcbe719-a995-4edb-9916-8985ff82e870
+
 # STM32F401RE Bare-Metal Drivers
 
 Register-level drivers for the NUCLEO-F401RE, written with CMSIS headers only (no HAL, no LL).
@@ -82,7 +86,6 @@ An I2C driver and `DEMO_I2C` are also included, but that demo is not validated y
 ### GPIO
 LD2 stays on while B1 is held.
 
-<!-- VIDEO GPIO: drag and drop the video here in GitHub's web editor -->
 
 ### EXTI
 Each press on B1 toggles LD2, using an interrupt.
