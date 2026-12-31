@@ -1,0 +1,7 @@
+../Drivers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Drivers/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	16	static
+../Core/Src/adc.c:9:6:adc1_init	8	static
+../Core/Src/adc.c:29:6:adc1_start_conversion	4	static
+../Core/Src/adc.c:34:9:adc1_data_ready	4	static
+../Core/Src/adc.c:39:10:adc1_read	4	static
+../Core/Src/adc.c:45:6:ADC_IRQHandler	4	static

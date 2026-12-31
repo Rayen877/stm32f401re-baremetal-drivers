@@ -1,0 +1,13 @@
+../Drivers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Drivers/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	2
+../Core/Src/spi.c:14:6:spi_gpio_init	1
+../Core/Src/spi.c:30:6:spi1_config	1
+../Core/Src/spi.c:43:13:spi_flush	1
+../Core/Src/spi.c:49:6:spi_transmit	5
+../Core/Src/spi.c:60:6:spi_transfer_recieve	7
+../Core/Src/spi.c:77:6:spi1_recieve	1
+../Core/Src/spi.c:82:6:spi1_rx_irq_enable	1
+../Core/Src/spi.c:90:6:spi1_rx_irq_disable	1
+../Core/Src/spi.c:95:6:SPI1_IRQHandler	3
+../Core/Src/spi.c:103:6:cs_enable	1
+../Core/Src/spi.c:104:6:cs_disable	1

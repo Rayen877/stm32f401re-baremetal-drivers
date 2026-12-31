@@ -1,0 +1,6 @@
+../Core/Src/gpio.c:8:6:gpio_led_init	1
+../Core/Src/gpio.c:15:6:gpio_button_init	1
+../Core/Src/gpio.c:21:6:led_on	1
+../Core/Src/gpio.c:22:6:led_off	1
+../Core/Src/gpio.c:23:6:led_toggle	1
+../Core/Src/gpio.c:25:9:button_is_pressed	1

@@ -1,0 +1,7 @@
+../Drivers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Drivers/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	2
+../Core/Src/adc.c:9:6:adc1_init	1
+../Core/Src/adc.c:29:6:adc1_start_conversion	1
+../Core/Src/adc.c:34:9:adc1_data_ready	1
+../Core/Src/adc.c:39:10:adc1_read	1
+../Core/Src/adc.c:45:6:ADC_IRQHandler	2
